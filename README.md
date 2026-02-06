@@ -1,4 +1,4 @@
-# 👨‍💻 Portfólio Profissional — Engenheiro de Machine Learning
+# 👨‍💻 ERIK MARTA GARCIA — Engenheiro de Machine Learning
 
 Bem-vindo ao meu portfólio profissional de **Engenharia de Machine Learning**.
 
